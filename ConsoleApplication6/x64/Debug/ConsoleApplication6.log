@@ -1,2 +1,3 @@
 ﻿  ConsoleApplication6.cpp
+C:\Users\РОМАН\source\repos\ConsoleApplication6\ConsoleApplication6\ConsoleApplication6.cpp(17,9): warning C4101: 'z1': unreferenced local variable
   ConsoleApplication6.vcxproj -> C:\Users\РОМАН\source\repos\ConsoleApplication6\x64\Debug\ConsoleApplication6.exe
